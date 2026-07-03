@@ -1,0 +1,17 @@
+# Primo Properties
+
+> A multi-disciplinary property firm across Pretoria and the Dolphin Coast — property management, community scheme administration, sales, leasing, and utility management.
+
+## Pages
+- [Home](/): Search hero, featured listings, service lines, trust band, AI assistant.
+- [Properties](/properties): Grid + map listings across sale, rental, developments and sold.
+- [Sell With Us](/sell): Guided valuation flow and landlord-intake path.
+- [Find Me a Property](/buy): Buyer requirements wizard and matched alerts.
+- [Property Management](/manage): Landlord services and portfolio management.
+- [Body Corporates & HOAs](/schemes): Community scheme administration.
+- [Utility Management](/utility): Metering, recovery audits, disputes.
+- [Attorney Connect](/connect-attorney): Vetted conveyancing panel and transfer estimator.
+- [Book an Appointment](/book): Branch-aware viewings, valuations, consultations.
+- [About](/about): Firm history, mission, regulatory posture.
+- [Team](/team): People by branch.
+- [Contact](/contact): Three branches — Menlo Park, Pretoria CBD, Ballito.
